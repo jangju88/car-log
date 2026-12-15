@@ -1,5 +1,5 @@
-# car-log
-차량운행관리 앱
+# 차량운행관리 앱
+필요 csv file 아래 2개에 차량기본정보 및 운행기록함.
 차량정보파일 "vehicles.csv" 
 필드 : plate,model,dept,team,status,driver,depart_time,parking_name,lat,lon,odometer
 data :180허6469,투싼 디젤,통합공용,통합공용차량_창원,대기,,,DNS미음공장 주차장,35.19922722781245,128.66763934373185,67551
